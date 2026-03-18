@@ -1,0 +1,298 @@
+*{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+body{
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #0cc0df;
+  }
+
+header{
+    padding: 20px;
+}
+
+.play{
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  padding: 10px 20px 10px 20px;
+  background-color: #c1ff72;
+  font-size: 25px;
+  border-radius: 20px;
+  border: none;
+  text-align: right;
+  transition: ease 0.3s;
+}
+
+.play:hover{
+    background-color: #26017c;
+}
+
+.play:hover a{
+    transform: scale(1.1);
+  color: #c1ff72;
+}
+
+.play a{
+  color: #0cc0df;
+  text-decoration: none;
+  transition: ease 0.3s;
+}
+
+h2{
+    font-size: 70px;
+    text-align: center;
+    color: #ceff90;
+}
+
+.container{
+    position:relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 100px 50px;
+    padding: 100px;
+}
+
+.container .card{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 220px;
+    height: 220px;
+    background-color: #c1ff72 ;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.06) 0px 2px 4px 0px inset;
+    transition: 0.5s ease;
+}
+
+.container .card:hover{
+    background-color: #26017c;
+}
+
+.container .card:hover i{
+    color: #c1ff72;
+}
+
+.container .card:hover .content h1{
+    color: #c1ff72;
+}
+
+.imgBx{
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin: auto;
+}
+
+i{
+    font-size: 120px;
+    color: #26017c;
+    transition: 0.5s ease;
+}
+
+.container .card .content{
+    position: absolute;
+    top: 170px;
+    width: 100%;
+    padding: 0 30px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.5s ease;
+}
+
+.container .card .content h1{
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 35px;
+  color: #26017c;
+  font-weight: 700;
+}
+
+
+
+#question-box #number{
+    margin-top: -70px;
+    margin-bottom: 50px;
+}
+
+#question{
+    margin-left: 10px;
+    margin-right: 10px;
+    text-align: center;
+    font-size: 35px;
+    color: #26017c;
+}
+
+    #choices{
+        position:relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 50px;
+        padding: 100px;
+    }
+
+    #choices button{
+        padding: 40px;
+        width: 500px;
+        height: 150px;
+        font-size: 40px;
+        border-radius: 15px;
+        border: none;
+        outline: none;
+        font-family: "Lilita One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        overflow: hidden;
+        font-size: clamp(16px, 2.5vw, 40px);
+        line-height: 1.2;
+    }
+
+    #choices #choice1{
+        background-color: red;
+        color: white;
+    }
+
+    #choices #choice2{
+        background-color: #26017c;
+        color: white;
+    }
+
+    #choices #choice3{
+        background-color: #faa307;
+        color: white;
+    }
+
+    #choices #choice4{
+        background-color: #6a994e;
+        color: white;
+    }
+
+#end-screen{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#end-screen h2{
+    font-size: 90px;
+}
+
+#end-screen p{
+    font-size: 70px;
+    text-align: center;
+    color: #26017c;
+    margin-bottom: 20px;
+}
+
+#end-screen #results-list{
+    font-size: 30px;
+    text-align: center;
+    margin: 20px auto;
+    width: 1000px;
+}
+
+.result-item{
+    border-radius: 15px;
+    color: #26017c;
+    margin-bottom: 20px;
+    background-color: #c1ff72;
+    padding: 20px;
+}
+
+#end-screen #play-again{
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    padding: 10px 20px 10px 20px;
+    background-color: #c1ff72;
+    font-size: 40px;
+    border-radius: 20px;
+    border: none;
+    color: #0cc0df;
+    text-align: center;
+    display: block;
+    margin: 20px auto;
+    transition: ease 0.3s;
+}
+
+#end-screen #play-again:hover{
+    background-color: #26017c;
+    color: #c1ff72;
+    transform: scale(1.1);
+}
+
+.correct-answer{
+    color: green;
+    font-weight: bold;
+}
+
+
+@media (min-width: 769px) {
+  #choices button {
+    width: 500px; 
+  }
+}
+
+
+@media (max-width: 1245px) {
+  #choices {
+    padding: 40px;
+    gap: 20px;
+  }
+
+  #choices button {
+    width: 400px;    
+    height: auto;
+    min-height: 100px;
+    font-size: clamp(18px, 4vw, 28px);
+  }
+}
+
+@media (max-width: 1024px) {
+    #end-screen #results-list{
+        width: 900px;
+    }
+}
+
+
+@media (max-width: 990px)
+{
+    #choices button{
+        width: 500px;
+        flex-direction: row;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

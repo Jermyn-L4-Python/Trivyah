@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="login-container">
+        <form id = "loginForm">
+            <h1>LOGIN</h1>
+            <div class="input-box">
+                <input type="text" name="username" placeholder="E-mail" id="email" required>
+                <i class='bx  bxs-user'  ></i> 
+            </div>
+            <div class="input-box">
+                <input type="password" name="pass" placeholder="Password" id="password" required>
+                <i class='bx  bxs-lock'  ></i>  
+            </div>
+
+                <button type = "submit" class="btn">Login</button>
+            
+            <div class="register-link">
+                <p>Don't have an account? <a href="register.html">Register</a></p>
+            </div>
+            
+        </form>
+        <p id="errorMessage"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

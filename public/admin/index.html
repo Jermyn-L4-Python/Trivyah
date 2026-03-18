@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            font-family: "Lilita One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+        h2{
+            text-align: center;
+            color: #c1ff72;
+            font-size: 50px;
+            margin: 10px;
+        }
+
+        table{
+            border: 2px solid #26017c;
+            border-radius: 15px;
+            color: #26017c;
+            background-color: #c1ff72;
+        }
+
+        thead th{
+            padding: 20px;
+            min-width: 200px;
+            font-size: 30px;
+            color: #26017c;
+        }
+
+        tbody{
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .add-button{
+            font-family: "Lilita One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            padding: 10px 20px 10px 20px;
+            background-color: #c1ff72;
+            font-size: 30px;
+            width: 200px;
+            border-radius: 20px;
+            border: none;
+            color: #0cc0df;
+            text-align: center;
+            display: block;
+            margin: 20px auto;
+            transition: ease 0.3s;
+            text-decoration: none;
+        }
+
+        .add-button:hover{
+            background-color: #26017c;
+            color: #c1ff72;
+            transform: scale(1.1);
+        }
+
+        .edit-user{
+            font-family: "Lilita One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            padding: 10px 20px 10px 20px;
+            background-color: #26017c;
+            font-size: 20px;
+            border-radius: 20px;
+            border: none;
+            width: 100px;
+            color: #0cc0df;
+            text-align: center;
+            display: block;
+            margin: 10px auto;
+            transition: ease 0.3s;
+            text-decoration: none;
+        }
+
+        .edit-user:hover{
+            color: #c1ff72;
+        }
+
+        .delete-button{
+            font-family: "Lilita One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            width: 100px;
+            padding: 10px 20px 10px 20px;
+            background-color: #26017c;
+            font-size: 20px;
+            border-radius: 20px;
+            border: none;
+            color: #0cc0df;
+            text-align: center;
+            display: block;
+            margin: 10px auto;
+            transition: ease 0.3s;
+            text-decoration: none;
+        }
+
+        .delete-button:hover{
+            color: #c1ff72;
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="admin-container">
+        <h2>Admin Panel</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            
+            <tbody id="userTableBody">
+                <!-- users will be found here -->
+            </tbody>
+            
+        </table>
+        <a href="add-user.html" class = "add-button">Add User</a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
